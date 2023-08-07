@@ -6,15 +6,7 @@ O YouEngPrep é um repositório dedicado a fornecer uma ampla gama de recursos p
 
 ## Navegação
 
-- [Página Inicial](Home.md)
-- [Materiais de Estudo](Materiais.md)
-- [Projetos](Projetos.md)
-- [Lições Avançadas](Licoes.md)
-- [Tecnologia](Tecnologia.md)
-- [Ciência de Dados](CienciaDados.md)
-- [Engenharia de Dados](EngenhariaDados.md)
-- [Ágil e Scrum](AgilScrum.md)
-- [Contribuir](Contribuir.md)
+- [YouEngPrep](YouEngPrep.md)
 
 ## Materiais de Estudo
 
