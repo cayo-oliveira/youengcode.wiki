@@ -37,13 +37,3 @@ Nesta segunda sprint, os participantes se dedicarão ao planejamento do projeto 
 **Feature Git Hub: Resolução de Conflitos e Branching**
 
 Nesta terceira sprint, os participantes mergulharão no estudo de Cálculo 1, abordando o conceito de integrais e suas aplicações. Além disso, aprofundarão seus conhecimentos em Python, explorando funções avançadas e módulos. A principal atividade desta sprint será o desenvolvimento do projeto YouEngPrep em Python, onde aplicarão tudo o que aprenderam nas sprints anteriores. Também aprenderão a lidar com resolução de conflitos e branching no Git Hub.
-
-## Projeto Inicial: YouEngPrep
-
-O projeto inicial para esta Release é o YouEngPrep, que tem como objetivo auxiliar estudantes na preparação para o vestibular da Universidade Estadual de Pernambuco (UPE). O YouEngPrep será um programa em Python que oferecerá materiais de estudo, simulados e recursos interativos para as disciplinas específicas do vestibular de Engenharia da UPE. O projeto abrangerá conceitos de Cálculo, Física e outras matérias relevantes.
-
-A equipe do Python Learning estará disponível para ajudar no desenvolvimento do YouEngPrep, oferecendo suporte, orientação e feedback durante todo o processo. Este projeto proporcionará aos participantes uma oportunidade valiosa de aplicar seus conhecimentos de Python em um cenário real, ao mesmo tempo que contribuirão para a comunidade de estudantes que buscam ingressar na universidade.
-
-Com o projeto YouEngPrep, os participantes poderão consolidar seus conhecimentos em Python e Cálculo, além de ganhar experiência prática em desenvolvimento de software e colaboração em equipe. Acreditamos que essa experiência será enriquecedora e motivadora para cada um dos participantes, impulsionando-os a buscar novos desafios e projetos futuros.
-
-Junte-se a nós nesta empolgante jornada de aprendizado em Python e contribua para a criação de um recurso valioso para os futuros engenheiros da UPE. Vamos codificar juntos e transformar ideias em realidade! 🚀🐍
