@@ -14,7 +14,7 @@ A Release 3 do Python Learning está dividida em três sprints, cada uma com sua
 
 O projeto é composto pelas seguintes features:
 
-1. **Feature Cálculo 1:** Nesta seção, você encontrará informações, conceitos e exemplos práticos sobre Cálculo 1, incluindo limites, derivadas, integrais e aplicações.
+1. **Feature Cálculo 1:** Nesta seção, você encontrará informações, conceitos e exemplos práticos sobre Cálculo 1, incluindo limites, derivadas, integrais e aplicações. [Sprint 1](https://github.com/cayo-oliveira/youengcode/wiki/Release-3-%7C-Python-Learning#sprint-1-0708---2608)
 
 2. **Feature Python Básico:** Aqui, apresentamos um guia introdutório sobre Python, abordando variáveis, estruturas de controle, funções e outros fundamentos essenciais.
 
