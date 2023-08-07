@@ -10,7 +10,13 @@ O YouEngPrep é um repositório dedicado a fornecer uma ampla gama de recursos p
 
 ## Planejamento
 
-- [Release 3 | Python Learning](https://github.com/cayo-oliveira/youengcode/wiki/Release-3-%7C-Python-Learning)
+### Release 3
+
+- [Informações Gerais| Python Learning](https://github.com/cayo-oliveira/youengcode/wiki/Release-3-%7C-Python-Learning)
+- [Kanban](https://github.com/users/cayo-oliveira/projects/2/views/1)
+- [Cronograma Release 3](https://github.com/users/cayo-oliveira/projects/2/views/2)
+
+
 
 ## Como Contribuir?
 
