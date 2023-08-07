@@ -4,14 +4,13 @@
 
 O YouEngPrep é um repositório dedicado a fornecer uma ampla gama de recursos para estudantes da faculdade de Engenharia de Software da Universidade de Pernambuco (UPE). Aqui, você encontrará uma variedade de materiais, projetos, lições avançadas e práticas de desenvolvimento de software, ciência de dados, engenharia de dados, além de conceitos relacionados a tecnologia, ágil e scrum.
 
-## Navegação
+## Documentação de Negócio
 
-- [Releases e Sprints](https://github.com/cayo-oliveira/youengcode/wiki/YouEngPrep)
+- [Releases e Sprints](https://github.com/cayo-oliveira/youengcode/wiki/Releases-e-Sprints)
+
+## Planejamento
+
 - [Release 3 YouEngPrep](https://github.com/cayo-oliveira/youengcode/wiki/Release-3-%7C-Python-Learning)
-
-## Materiais de Estudo
-
-Nesta seção, você encontrará recursos e materiais de estudo para a disciplina de Engenharia de Software da UPE. Abordamos tópicos como Cálculo 1, Python, Git, entre outros.
 
 ## Como Contribuir?
 
