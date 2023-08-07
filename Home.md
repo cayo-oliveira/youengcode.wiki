@@ -12,34 +12,6 @@ O YouEngPrep é um repositório dedicado a fornecer uma ampla gama de recursos p
 
 Nesta seção, você encontrará recursos e materiais de estudo para a disciplina de Engenharia de Software da UPE. Abordamos tópicos como Cálculo 1, Python, Git, entre outros.
 
-## Projetos
-
-Aqui estão os projetos desenvolvidos pelos estudantes do YouEngPrep. São oportunidades para aplicar os conhecimentos em cenários práticos.
-
-## Lições Avançadas
-
-Nesta seção, apresentamos lições avançadas sobre desenvolvimento de software, arquitetura, padrões de projeto, práticas ágeis e muito mais.
-
-## Tecnologia
-
-Descubra artigos e discussões sobre as últimas tendências e avanços em tecnologia.
-
-## Ciência de Dados
-
-Aprenda sobre ciência de dados, análise de dados e técnicas de visualização.
-
-## Engenharia de Dados
-
-Explore conceitos e técnicas de engenharia de dados, armazenamento, processamento e análise.
-
-## Ágil e Scrum
-
-Compreenda os princípios e práticas ágeis, bem como a metodologia Scrum aplicada ao desenvolvimento de software.
-
-## Contribuir
-
-Contribua para o crescimento do YouEngPrep compartilhando seus conhecimentos, criando projetos e ajudando outros estudantes.
-
 ## Como Contribuir?
 
 - Faça um Fork do repositório.
