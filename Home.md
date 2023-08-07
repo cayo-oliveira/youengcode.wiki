@@ -7,7 +7,7 @@ O YouEngPrep é um repositório dedicado a fornecer uma ampla gama de recursos p
 ## Navegação
 
 - [Releases e Sprints](https://github.com/cayo-oliveira/youengcode/wiki/YouEngPrep)
-- [Planejamento YouEngPrep](https://github.com/cayo-oliveira/youengcode/wiki/YouEngPrep)
+- [Release 3 YouEngPrep](https://github.com/cayo-oliveira/youengcode/wiki/Release-3-%7C-Python-Learning)
 
 ## Materiais de Estudo
 
