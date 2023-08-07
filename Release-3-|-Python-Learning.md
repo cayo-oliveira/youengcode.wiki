@@ -25,19 +25,19 @@ O projeto é composto pelas seguintes features:
 ## Histórias
 
 ### Sprint 1 (07/08 - 26/08)
-- Histoía Cálculo 1: Limites
-- Histoía Python Básico: Variáveis, Funções.
-- Histoía Projeto Python Básico: Discovery do Projeto em Python
-- Histoía Git Hub: Comandos GitHub
+- História Cálculo 1: Limites
+- História Python Básico: Variáveis, Funções.
+- História Projeto Python Básico: Discovery do Projeto em Python
+- História Git Hub: Comandos GitHub
 
 ### Sprint 2 (27/08 - 15/09)
-- Histoía Cálculo 1: Derivadas
-- Histoía Python Básico: Condicionais, Loop.
-- Histoía Projeto Python Básico: Planejamento do Projeto de Python
-- Histoía Git Hub: Colaboração e Pull Requests
+- História Cálculo 1: Derivadas
+- História Python Básico: Condicionais, Loop.
+- História Projeto Python Básico: Planejamento do Projeto de Python
+- História Git Hub: Colaboração e Pull Requests
 
 ### Sprint 3 (16/09 - 06/10)
-- Histoía Cálculo 1: Integrais
-- Histoía Projeto Python Básico: Delivery do Projeto de Python
-- Histoía Docusaurus: Criação de Blog com a experiência e Documentação Técnica em .md do Projeto
+- História Cálculo 1: Integrais
+- História Projeto Python Básico: Delivery do Projeto de Python
+- História Docusaurus: Criação de Blog com a experiência e Documentação Técnica em .md do Projeto
 --------------------------------------------------------------------------------------------------------------------------
